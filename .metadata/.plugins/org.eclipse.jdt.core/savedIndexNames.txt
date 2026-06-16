@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Estudos - Programacao\Udemy\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1834840593.index
+1570852477.index
